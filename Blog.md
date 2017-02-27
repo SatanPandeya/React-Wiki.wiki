@@ -8,7 +8,7 @@
 - [React Parts - All the components you need](https://react.parts/native)
 - [GitHub - Awesome React Native](https://github.com/jondot/awesome-react-native)
 - [Going native with React, an introduction](https://ryanclark.me/going-native-with-react/)
-- 
+
 
 
 ## Video
